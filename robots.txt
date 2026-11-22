@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://navrang-rourkela.github.io/sitemap.xml
