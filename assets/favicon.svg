@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#d62828"/><stop offset=".25" stop-color="#fcbf49"/><stop offset=".5" stop-color="#1f8a5b"/><stop offset=".75" stop-color="#2b6cb0"/><stop offset="1" stop-color="#c2185b"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#g)"/><circle cx="32" cy="32" r="22" fill="#fbf7f0"/><text x="32" y="42" font-family="Georgia,serif" font-size="28" font-weight="700" text-anchor="middle" fill="#2b2a7a">N</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#F7F5F1"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#141210" stroke-width="1.5"/>
+  <polygon points="32,12 52,32 32,52 12,32" fill="none" stroke="#8A6A4A" stroke-width="1.2"/>
+  <text x="32" y="42" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="400" text-anchor="middle" fill="#141210">N</text>
+</svg>
